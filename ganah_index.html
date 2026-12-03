@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ganah Hassan - Cyber Security Engineering Student Portfolio">
+  <title>Ganah Hassan | Cybersecurity Portfolio</title>
+  <style>
+    :root {
+      --bg: #f3f6fa;
+      --surface: #ffffff;
+      --ink: #1d2939;
+      --muted: #667085;
+      --accent: #2f6fed;
+      --accent-dark: #244f9e;
+      --line: #dce4ee;
+      --navy: #142b4a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 90%); margin: auto; }
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 22px 0;
+      border-bottom: 3px solid #8db7ff;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: 1.5px; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; color: #d9e0e6; font-size: .92rem; }
+    nav a:hover { color: var(--accent); }
+    .hero { padding: 78px 0 68px; background: var(--navy); color: white; }
+    .eyebrow { color: #a9c9ff; text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; font-weight: 700; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.05; margin: 14px 0; }
+    .hero p { max-width: 720px; color: #dce3e9; font-size: 1.08rem; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 7px; font-weight: 700; }
+    .btn.primary { background: #ffffff; color: #17365d; }
+    .btn.secondary { border: 1px solid #a9bdd5; color: white; }
+    section { padding: 58px 0; }
+    .section-heading { margin: 0 0 24px; font-size: 1.8rem; }
+    .section-heading span { color: #2f5f9f; }
+    .about-grid, .two-col { display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 13px; padding: 24px; }
+    .card h3 { margin: 0 0 10px; }
+    .muted { color: var(--muted); }
+    .quick-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fact { padding: 15px; background: #f3f7fc; border-radius: 9px; }
+    .fact strong { display: block; font-size: .82rem; color: #2f5f9f; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+    .tag { background: #eef4fb; color: #24466f; border: 1px solid #d9e6f5; padding: 6px 10px; border-radius: 999px; font-size: .88rem; }
+    .timeline { display: grid; gap: 14px; }
+    .item { border-left: 3px solid #5b91e8; padding: 2px 0 3px 18px; }
+    .item h3 { margin: 0; font-size: 1.05rem; }
+    .item .meta { color: var(--muted); font-size: .9rem; }
+    .project-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    .project { background: white; padding: 19px; border: 1px solid var(--line); border-radius: 11px; }
+    .project h3 { margin: 0 0 6px; font-size: 1rem; }
+    .project p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .contact { background: var(--navy); color: white; }
+    .contact .muted { color: #d5dde4; }
+    .contact a { color: #b9d4ff; }
+    footer { padding: 18px 0; background: #0d1d32; color: #aeb9c3; text-align: center; font-size: .85rem; }
+    @media (max-width: 720px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .about-grid, .two-col, .skills-grid, .project-list { grid-template-columns: 1fr; }
+      .hero { padding: 58px 0; }
+      section { padding: 42px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">GANAH HASSAN</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#training">Training</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">Cyber Security Engineering Student</div>
+        <h1>Ganah Hassan</h1>
+        <p>
+          Cyber Security Engineering student with a strong foundation in networking and network security,
+          and a growing interest in Security Operations Center (SOC) and Incident Response.
+          Interested in building secure network infrastructures and developing practical cybersecurity skills.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+        <p style="margin-top:18px;font-size:.92rem">
+          <a href="https://www.linkedin.com/in/ganah-hassan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          &nbsp;·&nbsp;
+          <a href="https://github.com/ganahassanabdelhai2005" target="_blank" rel="noopener noreferrer">GitHub</a>
+          &nbsp;·&nbsp;
+          <a href="https://gamma.app/docs/Ganah-Hassan-Cybersecurity-Engineer-IR-gtn4xikdkn8xb5" target="_blank" rel="noopener noreferrer">Existing Portfolio</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-heading">About <span>Me</span></h2>
+        <div class="about-grid">
+          <div class="card">
+            <p>
+              I am a fourth-year student at the Faculty of Computers and Artificial Intelligence,
+              Egyptian Russian University, specializing in Cyber Security Engineering.
+              My main interests include networking, network security, SOC operations, and incident response.
+              I have worked on networking labs and academic projects involving routing, switching,
+              network services, and security fundamentals.
+            </p>
+          </div>
+          <div class="card quick-facts">
+            <div class="fact"><strong>University</strong>Egyptian Russian University</div>
+            <div class="fact"><strong>Academic Year</strong>Fourth Year</div>
+            <div class="fact"><strong>Specialization</strong>Cyber Security Engineering</div>
+            <div class="fact"><strong>Primary Focus</strong>Networking & Cybersecurity</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-heading">Technical <span>Skills</span></h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Networking</h3>
+            <div class="tag-list">
+              <span class="tag">Routing & Switching</span><span class="tag">OSPF</span>
+              <span class="tag">Static & Dynamic Routing</span><span class="tag">VLANs</span>
+              <span class="tag">Inter-VLAN Routing</span><span class="tag">Trunking</span>
+              <span class="tag">IPv4 & IPv6</span><span class="tag">IP Addressing</span>
+              <span class="tag">Subnetting & VLSM</span><span class="tag">DHCP</span>
+              <span class="tag">DHCP Server</span><span class="tag">Access Control Lists (ACLs)</span>
+              <span class="tag">NAT & PAT</span><span class="tag">STP</span>
+              <span class="tag">Port Security</span><span class="tag">DNS Fundamentals</span>
+              <span class="tag">Network Troubleshooting</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Network Security</h3>
+            <div class="tag-list">
+              <span class="tag">Network Security Fundamentals</span>
+              <span class="tag">Firewalls</span><span class="tag">IDS & IPS</span>
+              <span class="tag">Network Traffic Analysis</span>
+              <span class="tag">Network Threats & Attacks</span>
+              <span class="tag">Access Control & Filtering</span>
+              <span class="tag">Secure Network Configuration</span>
+              <span class="tag">SSH</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>SOC & Incident Response</h3>
+            <div class="tag-list">
+              <span class="tag">SIEM Solutions</span><span class="tag">Security Monitoring</span>
+              <span class="tag">Log Analysis Fundamentals</span><span class="tag">Threat Detection</span>
+              <span class="tag">Incident Response Fundamentals</span>
+              <span class="tag">Security Events & Alerts</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Tools & Programming</h3>
+            <div class="tag-list">
+              <span class="tag">Cisco Packet Tracer</span><span class="tag">Kali Linux</span>
+              <span class="tag">Wireshark</span><span class="tag">Nmap</span>
+              <span class="tag">Linux Server</span><span class="tag">Visual Studio Code</span>
+              <span class="tag">C++</span><span class="tag">Python</span>
+              <span class="tag">HTML</span><span class="tag">CSS</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+        </div>
+        <p class="muted">Skills listed reflect coursework, training, and practical lab experience.</p>
+      </div>
+    </section>
+
+    <section id="training">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-heading">Training & <span>Certifications</span></h2>
+          <div class="card timeline">
+            <div class="item"><h3>CCNA Routing & Switching</h3><div class="meta">NTI – Creativa | Completed – Certificate received</div></div>
+            <div class="item"><h3>Network Security</h3><div class="meta">National Telecommunication Institute (NTI) | Completed – Certificate received</div></div>
+            <div class="item"><h3>Python Programming Training</h3><div class="meta">Egyptian Russian University | Completed – Certificate received</div></div>
+            <div class="item"><h3>C++ Programming Training</h3><div class="meta">Octopus Academy | Completed</div></div>
+          </div>
+        </div>
+        <div>
+          <h2 class="section-heading">Additional <span>Tracks</span></h2>
+          <div class="card timeline">
+            <div class="item"><h3>Incident Response Track</h3><div class="meta">Digital Egypt Pioneers Initiative (DEPI) | Participated</div></div>
+            <div class="item"><h3>SOC Analyst Track</h3><div class="meta">Instant | Participated</div></div>
+          </div>
+          <h2 class="section-heading" style="margin-top:28px">Education</h2>
+          <div class="card">
+            <h3>Egyptian Russian University</h3>
+            <div class="meta muted">Faculty of Computers and Artificial Intelligence</div>
+            <p class="muted">Fourth-Year Student – Cyber Security Engineering</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-heading">Selected <span>Projects</span></h2>
+        <div class="project-list">
+          <article class="project">
+            <h3>Network Infrastructure Design & Configuration</h3>
+            <p>CCNA Routing & Switching project using Cisco Packet Tracer. Implemented VLANs, Inter-VLAN Routing, IP Subnetting, DHCP on router and DHCP server, and OSPF dynamic routing.</p>
+          </article>
+          <article class="project">
+            <h3>OOP Gym Management System</h3>
+            <p>Object-oriented programming project developed using C++.</p>
+          </article>
+          <article class="project">
+            <h3>Kiosk Online Shopping System</h3>
+            <p>System analysis project focused on an online shopping kiosk system.</p>
+          </article>
+          <article class="project">
+            <h3>Clinic Appointment System</h3>
+            <p>Software project for managing clinic appointments.</p>
+          </article>
+          <article class="project">
+            <h3>AI-Based Voice Analysis for Health Monitoring</h3>
+            <p>Academic project exploring AI-based voice analysis for health monitoring.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container two-col">
+        <div>
+          <h2 class="section-heading">Professional <span>Experience</span></h2>
+          <div class="card timeline">
+            <div class="item"><h3>Egyptian Exchange (EGX)</h3><div class="meta">Training Program | 2 Weeks</div></div>
+            <div class="item"><h3>Egypt Post</h3><div class="meta">Training Visit / Practical Exposure | 1 Day</div></div>
+          </div>
+        </div>
+        <div>
+          <h2 class="section-heading">Languages</h2>
+          <div class="card">
+            <p><strong>Arabic:</strong> Native</p>
+            <p><strong>English:</strong> B2</p>
+            <p><strong>Russian:</strong> Basic</p>
+            <p><strong>German:</strong> Basic</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-heading">Get in <span>Touch</span></h2>
+        <p class="muted">I am interested in learning opportunities and practical experience in networking and cybersecurity.</p>
+        <p>Email: <a href="mailto:ganahassanabdelhai2005@gmail.com">ganahassanabdelhai2005@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/ganah-hassan" target="_blank" rel="noopener noreferrer">linkedin.com/in/ganah-hassan</a></p>
+        <p>GitHub: <a href="https://github.com/ganahassanabdelhai2005" target="_blank" rel="noopener noreferrer">github.com/ganahassanabdelhai2005</a></p>
+        <p>Portfolio: <a href="https://gamma.app/docs/Ganah-Hassan-Cybersecurity-Engineer-IR-gtn4xikdkn8xb5" target="_blank" rel="noopener noreferrer">View my Gamma portfolio</a></p>
+        <p class="muted">New Cairo, Cairo, Egypt</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ganah Hassan. Personal Portfolio.</footer>
+</body>
+</html>
